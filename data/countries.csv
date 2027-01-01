@@ -1,0 +1,198 @@
+iso3,iso2,name_en,name_fr,capital,region,subregion,area_km2,latitude,longitude,landlocked,un_member,currencies,languages,borders,flag_emoji
+AFG,AF,Afghanistan,Afghanistan,Kabul,Asia,Southern Asia,652230,33,65,true,true,AFN,Dari;Pashto;Turkmen,IRN;PAK;TKM;UZB;TJK;CHN,🇦🇫
+AGO,AO,Angola,Angola,Luanda,Africa,Middle Africa,1246700,-12.5,18.5,false,true,AOA,Portuguese,COG;COD;ZMB;NAM,🇦🇴
+ALB,AL,Albania,Albanie,Tirana,Europe,Southeast Europe,28748,41,20,false,true,ALL,Albanian,MNE;GRC;MKD;XKX,🇦🇱
+AND,AD,Andorra,Andorre,Andorra la Vella,Europe,Southern Europe,468,42.5,1.5,true,true,EUR,Catalan,FRA;ESP,🇦🇩
+ARE,AE,United Arab Emirates,Émirats arabes unis,Abu Dhabi,Asia,Western Asia,83600,24,54,false,true,AED,Arabic,OMN;SAU,🇦🇪
+ARG,AR,Argentina,Argentine,Buenos Aires,Americas,South America,2780400,-34,-64,false,true,ARS,Guaraní;Spanish,BOL;BRA;CHL;PRY;URY,🇦🇷
+ARM,AM,Armenia,Arménie,Yerevan,Asia,Western Asia,29743,40,45,true,true,AMD,Armenian,AZE;GEO;IRN;TUR,🇦🇲
+ATG,AG,Antigua and Barbuda,Antigua-et-Barbuda,Saint John's,Americas,Caribbean,442,17.05,-61.8,false,true,XCD,English,,🇦🇬
+AUS,AU,Australia,Australie,Canberra,Oceania,Australia and New Zealand,7692024,-27,133,false,true,AUD,English,,🇦🇺
+AUT,AT,Austria,Autriche,Vienna,Europe,Central Europe,83871,47.33333333,13.33333333,true,true,EUR,Austro-Bavarian German,CZE;DEU;HUN;ITA;LIE;SVK;SVN;CHE,🇦🇹
+AZE,AZ,Azerbaijan,Azerbaïdjan,Baku,Asia,Western Asia,86600,40.5,47.5,true,true,AZN,Azerbaijani;Russian,ARM;GEO;IRN;RUS;TUR,🇦🇿
+BDI,BI,Burundi,Burundi,Gitega,Africa,Eastern Africa,27834,-3.5,30,true,true,BIF,French;Kirundi,COD;RWA;TZA,🇧🇮
+BEL,BE,Belgium,Belgique,Brussels,Europe,Western Europe,30528,50.83333333,4,false,true,EUR,German;French;Dutch,FRA;DEU;LUX;NLD,🇧🇪
+BEN,BJ,Benin,Bénin,Porto-Novo,Africa,Western Africa,112622,9.5,2.25,false,true,XOF,French,BFA;NER;NGA;TGO,🇧🇯
+BFA,BF,Burkina Faso,Burkina Faso,Ouagadougou,Africa,Western Africa,272967,13,-2,true,true,XOF,French,BEN;CIV;GHA;MLI;NER;TGO,🇧🇫
+BGD,BD,Bangladesh,Bangladesh,Dhaka,Asia,Southern Asia,147570,24,90,false,true,BDT,Bengali,MMR;IND,🇧🇩
+BGR,BG,Bulgaria,Bulgarie,Sofia,Europe,Southeast Europe,110879,43,25,false,true,EUR,Bulgarian,GRC;MKD;ROU;SRB;TUR,🇧🇬
+BHR,BH,Bahrain,Bahreïn,Manama,Asia,Western Asia,765,26,50.55,false,true,BHD,Arabic,,🇧🇭
+BHS,BS,Bahamas,Bahamas,Nassau,Americas,Caribbean,13943,24.25,-76,false,true,BSD;USD,English,,🇧🇸
+BIH,BA,Bosnia and Herzegovina,Bosnie-Herzégovine,Sarajevo,Europe,Southeast Europe,51209,44,18,false,true,BAM,Bosnian;Croatian;Serbian,HRV;MNE;SRB,🇧🇦
+BLR,BY,Belarus,Biélorussie,Minsk,Europe,Eastern Europe,207600,53,28,true,true,BYN,Belarusian;Russian,LVA;LTU;POL;RUS;UKR,🇧🇾
+BLZ,BZ,Belize,Belize,Belmopan,Americas,Central America,22966,17.25,-88.75,false,true,BZD,Belizean Creole;English;Spanish,GTM;MEX,🇧🇿
+BOL,BO,Bolivia,Bolivie,Sucre,Americas,South America,1098581,-17,-65,true,true,BOB,Aymara;Guaraní;Quechua;Spanish,ARG;BRA;CHL;PRY;PER,🇧🇴
+BRA,BR,Brazil,Brésil,Brasília,Americas,South America,8515767,-10,-55,false,true,BRL,Portuguese,ARG;BOL;COL;GUY;PRY;PER;SUR;URY;VEN,🇧🇷
+BRB,BB,Barbados,Barbade,Bridgetown,Americas,Caribbean,430,13.16666666,-59.53333333,false,true,BBD,English,,🇧🇧
+BRN,BN,Brunei,Brunei,Bandar Seri Begawan,Asia,South-Eastern Asia,5765,4.5,114.66666666,false,true,BND;SGD,Malay,MYS,🇧🇳
+BTN,BT,Bhutan,Bhoutan,Thimphu,Asia,Southern Asia,38394,27.5,90.5,true,true,BTN;INR,Dzongkha,CHN;IND,🇧🇹
+BWA,BW,Botswana,Botswana,Gaborone,Africa,Southern Africa,582000,-22,24,true,true,BWP,English;Tswana,NAM;ZAF;ZMB;ZWE,🇧🇼
+CAF,CF,Central African Republic,République centrafricaine,Bangui,Africa,Middle Africa,622984,7,21,true,true,XAF,French;Sango,CMR;TCD;COD;COG;SSD;SDN,🇨🇫
+CAN,CA,Canada,Canada,Ottawa,Americas,North America,9984670,60,-95,false,true,CAD,English;French,USA,🇨🇦
+CHE,CH,Switzerland,Suisse,Bern,Europe,Western Europe,41284,47,8,true,true,CHF,French;Swiss German;Italian;Romansh,AUT;FRA;ITA;LIE;DEU,🇨🇭
+CHL,CL,Chile,Chili,Santiago,Americas,South America,756102,-30,-71,false,true,CLP,Spanish,ARG;BOL;PER,🇨🇱
+CHN,CN,China,Chine,Beijing,Asia,Eastern Asia,9706961,35,105,false,true,CNY,Chinese,AFG;BTN;MMR;IND;KAZ;NPL;PRK;KGZ;LAO;MNG;PAK;RUS;TJK;VNM,🇨🇳
+CIV,CI,Ivory Coast,Côte d'Ivoire,Yamoussoukro,Africa,Western Africa,322463,8,-5,false,true,XOF,French,BFA;GHA;GIN;LBR;MLI,🇨🇮
+CMR,CM,Cameroon,Cameroun,Yaoundé,Africa,Middle Africa,475442,6,12,false,true,XAF,English;French,CAF;TCD;COG;GNQ;GAB;NGA,🇨🇲
+COD,CD,DR Congo,Congo (Rép. dém.),Kinshasa,Africa,Middle Africa,2344858,0,25,false,true,CDF,French;Kikongo;Lingala;Tshiluba;Swahili,AGO;BDI;CAF;COG;RWA;SSD;TZA;UGA;ZMB,🇨🇩
+COG,CG,Congo,Congo,Brazzaville,Africa,Middle Africa,342000,-1,15,false,true,XAF,French;Kikongo;Lingala,AGO;CMR;CAF;COD;GAB,🇨🇬
+COL,CO,Colombia,Colombie,Bogotá,Americas,South America,1141748,4,-72,false,true,COP,Spanish,BRA;ECU;PAN;PER;VEN,🇨🇴
+COM,KM,Comoros,Comores,Moroni,Africa,Eastern Africa,1862,-12.16666666,44.25,false,true,KMF,Arabic;French;Comorian,,🇰🇲
+CPV,CV,Cape Verde,Îles du Cap-Vert,Praia,Africa,Western Africa,4033,16,-24,false,true,CVE,Portuguese,,🇨🇻
+CRI,CR,Costa Rica,Costa Rica,San José,Americas,Central America,51100,10,-84,false,true,CRC,Spanish,NIC;PAN,🇨🇷
+CUB,CU,Cuba,Cuba,Havana,Americas,Caribbean,109884,21.5,-80,false,true,CUP,Spanish,,🇨🇺
+CYP,CY,Cyprus,Chypre,Nicosia,Europe,Southern Europe,9251,35,33,false,true,EUR,Greek;Turkish,,🇨🇾
+CZE,CZ,Czechia,Tchéquie,Prague,Europe,Central Europe,78865,49.75,15.5,true,true,CZK,Czech;Slovak,AUT;DEU;POL;SVK,🇨🇿
+DEU,DE,Germany,Allemagne,Berlin,Europe,Western Europe,357114,51,9,false,true,EUR,German,AUT;BEL;CZE;DNK;FRA;LUX;NLD;POL;CHE,🇩🇪
+DJI,DJ,Djibouti,Djibouti,Djibouti,Africa,Eastern Africa,23200,11.5,43,false,true,DJF,Arabic;French,ERI;ETH;SOM,🇩🇯
+DMA,DM,Dominica,Dominique,Roseau,Americas,Caribbean,751,15.41666666,-61.33333333,false,true,XCD,English,,🇩🇲
+DNK,DK,Denmark,Danemark,Copenhagen,Europe,Northern Europe,43094,56,10,false,true,DKK,Danish,DEU,🇩🇰
+DOM,DO,Dominican Republic,République dominicaine,Santo Domingo,Americas,Caribbean,48671,19,-70.66666666,false,true,DOP,Spanish,HTI,🇩🇴
+DZA,DZ,Algeria,Algérie,Algiers,Africa,Northern Africa,2381741,28,3,false,true,DZD,Arabic,TUN;LBY;NER;MRT;MLI;MAR,🇩🇿
+ECU,EC,Ecuador,Équateur,Quito,Americas,South America,276841,-2,-77.5,false,true,USD,Spanish,COL;PER,🇪🇨
+EGY,EG,Egypt,Égypte,Cairo,Africa,Northern Africa,1002450,27,30,false,true,EGP,Arabic,ISR;LBY;PSE;SDN,🇪🇬
+ERI,ER,Eritrea,Érythrée,Asmara,Africa,Eastern Africa,117600,15,39,false,true,ERN,Arabic;English;Tigrinya,DJI;ETH;SDN,🇪🇷
+ESP,ES,Spain,Espagne,Madrid,Europe,Southern Europe,505992,40,-4,false,true,EUR,Spanish,AND;FRA;PRT;MAR,🇪🇸
+EST,EE,Estonia,Estonie,Tallinn,Europe,Northern Europe,45227,59,26,false,true,EUR,Estonian,LVA;RUS,🇪🇪
+ETH,ET,Ethiopia,Éthiopie,Addis Ababa,Africa,Eastern Africa,1104300,8,38,true,true,ETB,Amharic,DJI;ERI;KEN;SOM;SSD;SDN,🇪🇹
+FIN,FI,Finland,Finlande,Helsinki,Europe,Northern Europe,338424,64,26,false,true,EUR,Finnish;Swedish,NOR;SWE;RUS,🇫🇮
+FJI,FJ,Fiji,Fidji,Suva,Oceania,Melanesia,18272,-18,175,false,true,FJD,English;Fijian;Fiji Hindi,,🇫🇯
+FRA,FR,France,France,Paris,Europe,Western Europe,551695,46,2,false,true,EUR,French,AND;BEL;DEU;ITA;LUX;MCO;ESP;CHE,🇫🇷
+FSM,FM,Micronesia,Micronésie,Palikir,Oceania,Micronesia,702,6.91666666,158.25,false,true,USD,English,,🇫🇲
+GAB,GA,Gabon,Gabon,Libreville,Africa,Middle Africa,267668,-1,11.75,false,true,XAF,French,CMR;COG;GNQ,🇬🇦
+GBR,GB,United Kingdom,Royaume-Uni,London,Europe,Northern Europe,242900,54,-2,false,true,GBP,English,IRL,🇬🇧
+GEO,GE,Georgia,Géorgie,Tbilisi,Asia,Western Asia,69700,42,43.5,false,true,GEL,Georgian,ARM;AZE;RUS;TUR,🇬🇪
+GHA,GH,Ghana,Ghana,Accra,Africa,Western Africa,238533,8,-2,false,true,GHS,English,BFA;CIV;TGO,🇬🇭
+GIN,GN,Guinea,Guinée,Conakry,Africa,Western Africa,245857,11,-10,false,true,GNF,French,CIV;GNB;LBR;MLI;SEN;SLE,🇬🇳
+GMB,GM,Gambia,Gambie,Banjul,Africa,Western Africa,10689,13.46666666,-16.56666666,false,true,GMD,English,SEN,🇬🇲
+GNB,GW,Guinea-Bissau,Guinée-Bissau,Bissau,Africa,Western Africa,36125,12,-15,false,true,XOF,Portuguese;Upper Guinea Creole,GIN;SEN,🇬🇼
+GNQ,GQ,Equatorial Guinea,Guinée équatoriale,Ciudad de la Paz,Africa,Middle Africa,28051,2,10,false,true,XAF,French;Portuguese;Spanish,CMR;GAB,🇬🇶
+GRC,GR,Greece,Grèce,Athens,Europe,Southern Europe,131990,39,22,false,true,EUR,Greek,ALB;BGR;TUR;MKD,🇬🇷
+GRD,GD,Grenada,Grenade,St. George's,Americas,Caribbean,344,12.11666666,-61.66666666,false,true,XCD,English,,🇬🇩
+GTM,GT,Guatemala,Guatemala,Guatemala City,Americas,Central America,108889,15.5,-90.25,false,true,GTQ,Spanish,BLZ;SLV;HND;MEX,🇬🇹
+GUY,GY,Guyana,Guyana,Georgetown,Americas,South America,214969,5,-59,false,true,GYD,English,BRA;SUR;VEN,🇬🇾
+HND,HN,Honduras,Honduras,Tegucigalpa,Americas,Central America,112492,15,-86.5,false,true,HNL,Spanish,GTM;SLV;NIC,🇭🇳
+HRV,HR,Croatia,Croatie,Zagreb,Europe,Southeast Europe,56594,45.16666666,15.5,false,true,EUR,Croatian,BIH;HUN;MNE;SRB;SVN,🇭🇷
+HTI,HT,Haiti,Haïti,Port-au-Prince,Americas,Caribbean,27750,19,-72.41666666,false,true,HTG,French;Haitian Creole,DOM,🇭🇹
+HUN,HU,Hungary,Hongrie,Budapest,Europe,Central Europe,93028,47,20,true,true,HUF,Hungarian,AUT;HRV;ROU;SRB;SVK;SVN;UKR,🇭🇺
+IDN,ID,Indonesia,Indonésie,Jakarta,Asia,South-Eastern Asia,1904569,-5,120,false,true,IDR,Indonesian,TLS;MYS;PNG,🇮🇩
+IND,IN,India,Inde,New Delhi,Asia,Southern Asia,3287590,20,77,false,true,INR,English;Hindi;Tamil,BGD;BTN;MMR;CHN;NPL;PAK,🇮🇳
+IRL,IE,Ireland,Irlande,Dublin,Europe,Northern Europe,70273,53,-8,false,true,EUR,English;Irish,GBR,🇮🇪
+IRN,IR,Iran,Iran,Tehran,Asia,Southern Asia,1648195,32,53,false,true,IRR,Persian (Farsi),AFG;ARM;AZE;IRQ;PAK;TUR;TKM,🇮🇷
+IRQ,IQ,Iraq,Irak,Baghdad,Asia,Western Asia,438317,33,44,false,true,IQD,Arabic;Sorani;Syriac,IRN;JOR;KWT;SAU;SYR;TUR,🇮🇶
+ISL,IS,Iceland,Islande,Reykjavik,Europe,Northern Europe,103000,65,-18,false,true,ISK,Icelandic,,🇮🇸
+ISR,IL,Israel,Israël,Jerusalem,Asia,Western Asia,20770,31.47,35.13,false,true,ILS,Arabic;Hebrew,EGY;JOR;LBN;PSE;SYR,🇮🇱
+ITA,IT,Italy,Italie,Rome,Europe,Southern Europe,301336,42.83333333,12.83333333,false,true,EUR,Italian,AUT;FRA;SMR;SVN;CHE;VAT,🇮🇹
+JAM,JM,Jamaica,Jamaïque,Kingston,Americas,Caribbean,10991,18.25,-77.5,false,true,JMD,English;Jamaican Patois,,🇯🇲
+JOR,JO,Jordan,Jordanie,Amman,Asia,Western Asia,89342,31,36,false,true,JOD,Arabic,IRQ;ISR;PSE;SAU;SYR,🇯🇴
+JPN,JP,Japan,Japon,Tokyo,Asia,Eastern Asia,377930,36,138,false,true,JPY,Japanese,,🇯🇵
+KAZ,KZ,Kazakhstan,Kazakhstan,Astana,Asia,Central Asia,2724900,48,68,true,true,KZT,Kazakh;Russian,CHN;KGZ;RUS;TKM;UZB,🇰🇿
+KEN,KE,Kenya,Kenya,Nairobi,Africa,Eastern Africa,580367,1,38,false,true,KES,English;Swahili,ETH;SOM;SSD;TZA;UGA,🇰🇪
+KGZ,KG,Kyrgyzstan,Kirghizistan,Bishkek,Asia,Central Asia,199951,41,75,true,true,KGS,Kyrgyz;Russian,CHN;KAZ;TJK;UZB,🇰🇬
+KHM,KH,Cambodia,Cambodge,Phnom Penh,Asia,South-Eastern Asia,181035,13,105,false,true,KHR;USD,Khmer,LAO;THA;VNM,🇰🇭
+KIR,KI,Kiribati,Kiribati,South Tarawa,Oceania,Micronesia,811,1.41666666,173,false,true,AUD;KID,English;Gilbertese,,🇰🇮
+KNA,KN,Saint Kitts and Nevis,Saint-Christophe-et-Niévès,Basseterre,Americas,Caribbean,261,17.33333333,-62.75,false,true,XCD,English,,🇰🇳
+KOR,KR,South Korea,Corée du Sud,Seoul,Asia,Eastern Asia,100210,37,127.5,false,true,KRW,Korean,PRK,🇰🇷
+KWT,KW,Kuwait,Koweït,Kuwait City,Asia,Western Asia,17818,29.5,47.75,false,true,KWD,Arabic,IRQ;SAU,🇰🇼
+LAO,LA,Laos,Laos,Vientiane,Asia,South-Eastern Asia,236800,18,105,true,true,LAK,Lao,MMR;KHM;CHN;THA;VNM,🇱🇦
+LBN,LB,Lebanon,Liban,Beirut,Asia,Western Asia,10452,33.83333333,35.83333333,false,true,LBP,Arabic;French,ISR;SYR,🇱🇧
+LBR,LR,Liberia,Liberia,Monrovia,Africa,Western Africa,111369,6.5,-9.5,false,true,LRD,English,GIN;CIV;SLE,🇱🇷
+LBY,LY,Libya,Libye,Tripoli,Africa,Northern Africa,1759540,25,17,false,true,LYD,Arabic,DZA;TCD;EGY;NER;SDN;TUN,🇱🇾
+LCA,LC,Saint Lucia,Sainte-Lucie,Castries,Americas,Caribbean,616,13.88333333,-60.96666666,false,true,XCD,English,,🇱🇨
+LIE,LI,Liechtenstein,Liechtenstein,Vaduz,Europe,Western Europe,160,47.26666666,9.53333333,true,true,CHF,German,AUT;CHE,🇱🇮
+LKA,LK,Sri Lanka,Sri Lanka,Colombo,Asia,Southern Asia,65610,7,81,false,true,LKR,Sinhala;Tamil,,🇱🇰
+LSO,LS,Lesotho,Lesotho,Maseru,Africa,Southern Africa,30355,-29.5,28.5,true,true,LSL;ZAR,English;Sotho,ZAF,🇱🇸
+LTU,LT,Lithuania,Lituanie,Vilnius,Europe,Northern Europe,65300,56,24,false,true,EUR,Lithuanian,BLR;LVA;POL;RUS,🇱🇹
+LUX,LU,Luxembourg,Luxembourg,Luxembourg,Europe,Western Europe,2586,49.75,6.16666666,true,true,EUR,German;French;Luxembourgish,BEL;FRA;DEU,🇱🇺
+LVA,LV,Latvia,Lettonie,Riga,Europe,Northern Europe,64559,57,25,false,true,EUR,Latvian,BLR;EST;LTU;RUS,🇱🇻
+MAR,MA,Morocco,Maroc,Rabat,Africa,Northern Africa,446550,32,-5,false,true,MAD,Arabic;Berber,DZA;ESP,🇲🇦
+MCO,MC,Monaco,Monaco,Monaco,Europe,Western Europe,2.02,43.73333333,7.4,false,true,EUR,French,FRA,🇲🇨
+MDA,MD,Moldova,Moldavie,Chișinău,Europe,Eastern Europe,33846,47,29,true,true,MDL,Moldavian,ROU;UKR,🇲🇩
+MDG,MG,Madagascar,Madagascar,Antananarivo,Africa,Eastern Africa,587041,-20,47,false,true,MGA,French;Malagasy,,🇲🇬
+MDV,MV,Maldives,Maldives,Malé,Asia,Southern Asia,300,3.25,73,false,true,MVR,Maldivian,,🇲🇻
+MEX,MX,Mexico,Mexique,Mexico City,Americas,North America,1964375,23,-102,false,true,MXN,Spanish,BLZ;GTM;USA,🇲🇽
+MHL,MH,Marshall Islands,Îles Marshall,Majuro,Oceania,Micronesia,181,9,168,false,true,USD,English;Marshallese,,🇲🇭
+MKD,MK,North Macedonia,Macédoine du Nord,Skopje,Europe,Southeast Europe,25713,41.83333333,22,true,true,MKD,Macedonian,ALB;BGR;GRC;XKX;SRB,🇲🇰
+MLI,ML,Mali,Mali,Bamako,Africa,Western Africa,1240192,17,-4,true,true,XOF,French,DZA;BFA;GIN;CIV;MRT;NER;SEN,🇲🇱
+MLT,MT,Malta,Malte,Valletta,Europe,Southern Europe,316,35.83333333,14.58333333,false,true,EUR,English;Maltese,,🇲🇹
+MMR,MM,Myanmar,Birmanie,Naypyidaw,Asia,South-Eastern Asia,676578,22,98,false,true,MMK,Burmese,BGD;CHN;IND;LAO;THA,🇲🇲
+MNE,ME,Montenegro,Monténégro,Podgorica,Europe,Southeast Europe,13812,42.5,19.3,false,true,EUR,Montenegrin,ALB;BIH;HRV;XKX;SRB,🇲🇪
+MNG,MN,Mongolia,Mongolie,Ulan Bator,Asia,Eastern Asia,1564110,46,105,true,true,MNT,Mongolian,CHN;RUS,🇲🇳
+MOZ,MZ,Mozambique,Mozambique,Maputo,Africa,Eastern Africa,801590,-18.25,35,false,true,MZN,Portuguese,MWI;ZAF;SWZ;TZA;ZMB;ZWE,🇲🇿
+MRT,MR,Mauritania,Mauritanie,Nouakchott,Africa,Western Africa,1030700,20,-12,false,true,MRU,Arabic,DZA;MLI;SEN,🇲🇷
+MUS,MU,Mauritius,Île Maurice,Port Louis,Africa,Eastern Africa,2040,-20.28333333,57.55,false,true,MUR,English;French;Mauritian Creole,,🇲🇺
+MWI,MW,Malawi,Malawi,Lilongwe,Africa,Eastern Africa,118484,-13.5,34,true,true,MWK,English;Chewa,MOZ;TZA;ZMB,🇲🇼
+MYS,MY,Malaysia,Malaisie,Kuala Lumpur,Asia,South-Eastern Asia,330803,2.5,112.5,false,true,MYR,English;Malay,BRN;IDN;THA,🇲🇾
+NAM,NA,Namibia,Namibie,Windhoek,Africa,Southern Africa,825615,-22,17,false,true,NAD;ZAR,Afrikaans;German;English;Herero;Kwangali;Lozi;Khoekhoe;Ndonga;Tswana,AGO;BWA;ZAF;ZMB,🇳🇦
+NER,NE,Niger,Niger,Niamey,Africa,Western Africa,1267000,16,8,true,true,XOF,French,DZA;BEN;BFA;TCD;LBY;MLI;NGA,🇳🇪
+NGA,NG,Nigeria,Nigéria,Abuja,Africa,Western Africa,923768,10,8,false,true,NGN,English,BEN;CMR;TCD;NER,🇳🇬
+NIC,NI,Nicaragua,Nicaragua,Managua,Americas,Central America,130373,13,-85,false,true,NIO,Spanish,CRI;HND,🇳🇮
+NLD,NL,Netherlands,Pays-Bas,Amsterdam,Europe,Western Europe,41850,52.5,5.75,false,true,EUR,Dutch,BEL;DEU,🇳🇱
+NOR,NO,Norway,Norvège,Oslo,Europe,Northern Europe,323802,62,10,false,true,NOK,Norwegian Nynorsk;Norwegian Bokmål;Sami,FIN;SWE;RUS,🇳🇴
+NPL,NP,Nepal,Népal,Kathmandu,Asia,Southern Asia,147181,28,84,true,true,NPR,Nepali,CHN;IND,🇳🇵
+NRU,NR,Nauru,Nauru,Yaren,Oceania,Micronesia,21,-0.53333333,166.91666666,false,true,AUD,English;Nauru,,🇳🇷
+NZL,NZ,New Zealand,Nouvelle-Zélande,Wellington,Oceania,Australia and New Zealand,270467,-41,174,false,true,NZD,English;Māori;New Zealand Sign Language,,🇳🇿
+OMN,OM,Oman,Oman,Muscat,Asia,Western Asia,309500,21,57,false,true,OMR,Arabic,SAU;ARE;YEM,🇴🇲
+PAK,PK,Pakistan,Pakistan,Islamabad,Asia,Southern Asia,881912,30,70,false,true,PKR,English;Urdu,AFG;CHN;IND;IRN,🇵🇰
+PAN,PA,Panama,Panama,Panama City,Americas,Central America,75417,9,-80,false,true,PAB;USD,Spanish,COL;CRI,🇵🇦
+PER,PE,Peru,Pérou,Lima,Americas,South America,1285216,-10,-76,false,true,PEN,Aymara;Quechua;Spanish,BOL;BRA;CHL;COL;ECU,🇵🇪
+PHL,PH,Philippines,Philippines,Manila,Asia,South-Eastern Asia,342353,13,122,false,true,PHP,English;Filipino,,🇵🇭
+PLW,PW,Palau,Palaos (Palau),Ngerulmud,Oceania,Micronesia,459,7.5,134.5,false,true,USD,English;Palauan,,🇵🇼
+PNG,PG,Papua New Guinea,Papouasie-Nouvelle-Guinée,Port Moresby,Oceania,Melanesia,462840,-6,147,false,true,PGK,English;Hiri Motu;Tok Pisin,IDN,🇵🇬
+POL,PL,Poland,Pologne,Warsaw,Europe,Central Europe,312679,52,20,false,true,PLN,Polish,BLR;CZE;DEU;LTU;RUS;SVK;UKR,🇵🇱
+PRK,KP,North Korea,Corée du Nord,Pyongyang,Asia,Eastern Asia,120538,40,127,false,true,KPW,Korean,CHN;KOR;RUS,🇰🇵
+PRT,PT,Portugal,Portugal,Lisbon,Europe,Southern Europe,92090,39.5,-8,false,true,EUR,Portuguese,ESP,🇵🇹
+PRY,PY,Paraguay,Paraguay,Asunción,Americas,South America,406752,-23,-58,true,true,PYG,Guaraní;Spanish,ARG;BOL;BRA,🇵🇾
+PSE,PS,Palestine,Palestine,Ramallah,Asia,Western Asia,6220,31.9,35.2,false,false,EGP;ILS;JOD,Arabic,ISR;EGY;JOR,🇵🇸
+QAT,QA,Qatar,Qatar,Doha,Asia,Western Asia,11586,25.5,51.25,false,true,QAR,Arabic,SAU,🇶🇦
+ROU,RO,Romania,Roumanie,Bucharest,Europe,Southeast Europe,238391,46,25,false,true,RON,Romanian,BGR;HUN;MDA;SRB;UKR,🇷🇴
+RUS,RU,Russia,Russie,Moscow,Europe,Eastern Europe,17098242,60,100,false,true,RUB,Russian,AZE;BLR;CHN;EST;FIN;GEO;KAZ;PRK;LVA;LTU;MNG;NOR;POL;UKR,🇷🇺
+RWA,RW,Rwanda,Rwanda,Kigali,Africa,Eastern Africa,26338,-2,30,true,true,RWF,English;French;Kinyarwanda,BDI;COD;TZA;UGA,🇷🇼
+SAU,SA,Saudi Arabia,Arabie Saoudite,Riyadh,Asia,Western Asia,2149690,25,45,false,true,SAR,Arabic,IRQ;JOR;KWT;OMN;QAT;ARE;YEM,🇸🇦
+SDN,SD,Sudan,Soudan,Khartoum,Africa,Northern Africa,1886068,15,30,false,true,SDG,Arabic;English,CAF;TCD;EGY;ERI;ETH;LBY;SSD,🇸🇩
+SEN,SN,Senegal,Sénégal,Dakar,Africa,Western Africa,196722,14,-14,false,true,XOF,French,GMB;GIN;GNB;MLI;MRT,🇸🇳
+SGP,SG,Singapore,Singapour,Singapore,Asia,South-Eastern Asia,710,1.36666666,103.8,false,true,SGD,English;Malay;Tamil;Chinese,,🇸🇬
+SLB,SB,Solomon Islands,Îles Salomon,Honiara,Oceania,Melanesia,28896,-8,159,false,true,SBD,English,,🇸🇧
+SLE,SL,Sierra Leone,Sierra Leone,Freetown,Africa,Western Africa,71740,8.5,-11.5,false,true,SLE,English,GIN;LBR,🇸🇱
+SLV,SV,El Salvador,Salvador,San Salvador,Americas,Central America,21041,13.83333333,-88.91666666,false,true,USD,Spanish,GTM;HND,🇸🇻
+SMR,SM,San Marino,Saint-Marin,City of San Marino,Europe,Southern Europe,61,43.76666666,12.41666666,true,true,EUR,Italian,ITA,🇸🇲
+SOM,SO,Somalia,Somalie,Mogadishu,Africa,Eastern Africa,637657,10,49,false,true,SOS,Arabic;Somali,DJI;ETH;KEN,🇸🇴
+SRB,RS,Serbia,Serbie,Belgrade,Europe,Southeast Europe,88361,44,21,true,true,RSD,Serbian,BIH;BGR;HRV;HUN;XKX;MKD;MNE;ROU,🇷🇸
+SSD,SS,South Sudan,Soudan du Sud,Juba,Africa,Middle Africa,619745,7,30,true,true,SSP,English,CAF;COD;ETH;KEN;SDN;UGA,🇸🇸
+STP,ST,São Tomé and Príncipe,São Tomé et Príncipe,São Tomé,Africa,Middle Africa,964,1,7,false,true,STN,Portuguese,,🇸🇹
+SUR,SR,Suriname,Surinam,Paramaribo,Americas,South America,163820,4,-56,false,true,SRD,Dutch,BRA;GUY,🇸🇷
+SVK,SK,Slovakia,Slovaquie,Bratislava,Europe,Central Europe,49037,48.66666666,19.5,true,true,EUR,Slovak,AUT;CZE;HUN;POL;UKR,🇸🇰
+SVN,SI,Slovenia,Slovénie,Ljubljana,Europe,Central Europe,20273,46.11666666,14.81666666,false,true,EUR,Slovene,AUT;HRV;ITA;HUN,🇸🇮
+SWE,SE,Sweden,Suède,Stockholm,Europe,Northern Europe,450295,62,15,false,true,SEK,Swedish,FIN;NOR,🇸🇪
+SWZ,SZ,Eswatini,Eswatini,Lobamba,Africa,Southern Africa,17364,-26.5,31.5,true,true,SZL;ZAR,English;Swazi,MOZ;ZAF,🇸🇿
+SYC,SC,Seychelles,Seychelles,Victoria,Africa,Eastern Africa,452,-4.58333333,55.66666666,false,true,SCR,Seychellois Creole;English;French,,🇸🇨
+SYR,SY,Syria,Syrie,Damascus,Asia,Western Asia,185180,35,38,false,true,SYP,Arabic,IRQ;ISR;JOR;LBN;TUR,🇸🇾
+TCD,TD,Chad,Tchad,N'Djamena,Africa,Middle Africa,1284000,15,19,true,true,XAF,Arabic;French,CMR;CAF;LBY;NER;NGA;SDN,🇹🇩
+TGO,TG,Togo,Togo,Lomé,Africa,Western Africa,56785,8,1.16666666,false,true,XOF,French,BEN;BFA;GHA,🇹🇬
+THA,TH,Thailand,Thaïlande,Bangkok,Asia,South-Eastern Asia,513120,15,100,false,true,THB,Thai,MMR;KHM;LAO;MYS,🇹🇭
+TJK,TJ,Tajikistan,Tadjikistan,Dushanbe,Asia,Central Asia,143100,39,71,true,true,TJS,Russian;Tajik,AFG;CHN;KGZ;UZB,🇹🇯
+TKM,TM,Turkmenistan,Turkménistan,Ashgabat,Asia,Central Asia,488100,40,60,true,true,TMT,Russian;Turkmen,AFG;IRN;KAZ;UZB,🇹🇲
+TLS,TL,Timor-Leste,Timor oriental,Dili,Asia,South-Eastern Asia,14874,-8.83333333,125.91666666,false,true,USD,Portuguese;Tetum,IDN,🇹🇱
+TON,TO,Tonga,Tonga,Nuku'alofa,Oceania,Polynesia,747,-20,-175,false,true,TOP,English;Tongan,,🇹🇴
+TTO,TT,Trinidad and Tobago,Trinité-et-Tobago,Port of Spain,Americas,Caribbean,5130,11,-61,false,true,TTD,English,,🇹🇹
+TUN,TN,Tunisia,Tunisie,Tunis,Africa,Northern Africa,163610,34,9,false,true,TND,Arabic,DZA;LBY,🇹🇳
+TUR,TR,Türkiye,Turquie,Ankara,Asia,Western Asia,783562,39,35,false,true,TRY,Turkish,ARM;AZE;BGR;GEO;GRC;IRN;IRQ;SYR,🇹🇷
+TUV,TV,Tuvalu,Tuvalu,Funafuti,Oceania,Polynesia,26,-8,178,false,true,AUD;TVD,English;Tuvaluan,,🇹🇻
+TWN,TW,Taiwan,Taïwan,Taipei,Asia,Eastern Asia,36193,23.5,121,false,false,TWD,Chinese,,🇹🇼
+TZA,TZ,Tanzania,Tanzanie,Dodoma,Africa,Eastern Africa,945087,-6,35,false,true,TZS,English;Swahili,BDI;COD;KEN;MWI;MOZ;RWA;UGA;ZMB,🇹🇿
+UGA,UG,Uganda,Ouganda,Kampala,Africa,Eastern Africa,241550,1,32,true,true,UGX,English;Swahili,COD;KEN;RWA;SSD;TZA,🇺🇬
+UKR,UA,Ukraine,Ukraine,Kyiv,Europe,Eastern Europe,603500,49,32,false,true,UAH,Ukrainian,BLR;HUN;MDA;POL;ROU;RUS;SVK,🇺🇦
+URY,UY,Uruguay,Uruguay,Montevideo,Americas,South America,181034,-33,-56,false,true,UYU,Spanish,ARG;BRA,🇺🇾
+USA,US,United States,États-Unis,Washington D.C.,Americas,North America,9372610,38,-97,false,true,USD,English,CAN;MEX,🇺🇸
+UZB,UZ,Uzbekistan,Ouzbékistan,Tashkent,Asia,Central Asia,447400,41,64,true,true,UZS,Russian;Uzbek,AFG;KAZ;KGZ;TJK;TKM,🇺🇿
+VAT,VA,Vatican City,Cité du Vatican,Vatican City,Europe,Southern Europe,0.44,41.9,12.45,true,false,EUR,Italian;Latin,ITA,🇻🇦
+VCT,VC,Saint Vincent and the Grenadines,Saint-Vincent-et-les-Grenadines,Kingstown,Americas,Caribbean,389,13.25,-61.2,false,true,XCD,English,,🇻🇨
+VEN,VE,Venezuela,Venezuela,Caracas,Americas,South America,916445,8,-66,false,true,VES,Spanish,BRA;COL;GUY,🇻🇪
+VNM,VN,Vietnam,Viêt Nam,Hanoi,Asia,South-Eastern Asia,331212,16.16666666,107.83333333,false,true,VND,Vietnamese,KHM;CHN;LAO,🇻🇳
+VUT,VU,Vanuatu,Vanuatu,Port Vila,Oceania,Melanesia,12189,-16,167,false,true,VUV,Bislama;English;French,,🇻🇺
+WSM,WS,Samoa,Samoa,Apia,Oceania,Polynesia,2842,-13.58333333,-172.33333333,false,true,WST,English;Samoan,,🇼🇸
+XKX,XK,Kosovo,Kosovo,Pristina,Europe,Southeast Europe,10908,42.666667,21.166667,true,false,EUR,Albanian;Serbian,ALB;MKD;MNE;SRB,🇽🇰
+YEM,YE,Yemen,Yémen,Sana'a,Asia,Western Asia,527968,15,48,false,true,YER,Arabic,OMN;SAU,🇾🇪
+ZAF,ZA,South Africa,Afrique du Sud,Pretoria;Bloemfontein;Cape Town,Africa,Southern Africa,1221037,-29,24,false,true,ZAR,Afrikaans;English;Southern Ndebele;Northern Sotho;Southern Sotho;Swazi;Tswana;Tsonga;Venda;Xhosa;Zulu,BWA;LSO;MOZ;NAM;SWZ;ZWE,🇿🇦
+ZMB,ZM,Zambia,Zambie,Lusaka,Africa,Eastern Africa,752612,-15,30,true,true,ZMW,English,AGO;BWA;COD;MWI;MOZ;NAM;TZA;ZWE,🇿🇲
+ZWE,ZW,Zimbabwe,Zimbabwe,Harare,Africa,Eastern Africa,390757,-20,30,true,true,BWP;CNY;EUR;GBP;INR;JPY;USD;ZAR;ZWG,Chibarwe;English;Kalanga;Khoisan;Ndau;Northern Ndebele;Chewa;Shona;Sotho;Tonga;Tswana;Tsonga;Venda;Xhosa;Zimbabwean Sign Language,BWA;MOZ;ZAF;ZMB,🇿🇼

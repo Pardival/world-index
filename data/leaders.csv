@@ -1,0 +1,390 @@
+country_iso3,role,title,name,party,start_date
+AFG,head_of_government,Prime Minister,Mohammad Hasan Akhund,Taliban,2023-07-17
+AFG,head_of_state,Supreme Leader,Hibatullah Akhundzada,Taliban,2021-08-15
+AGO,head_of_government,President,João Lourenço,People's Movement for the Liberation of Angola,2017-09-26
+AGO,head_of_state,President,João Lourenço,People's Movement for the Liberation of Angola,2017-08-23
+ALB,head_of_government,Prime Minister,Edi Rama,Socialist Party of Albania,
+ALB,head_of_state,President,Bajram Begaj,independent politician,2022-07-24
+AND,head_of_government,Prime Minister,Xavier Espot Zamora,Democrats for Andorra,2019-05-16
+AND,head_of_state,Co-Prince,Emmanuel Macron,Renaissance,2017-05-01
+AND,head_of_state,Co-Prince,Josep-Lluís Serrano Pentinat,,2025-01-01
+ARE,head_of_government,Prime Minister,Mohammed bin Rashid Al Maktoum,,
+ARE,head_of_state,President,Mohammed Bin Zayed Al Nahyan,,2022-05-14
+ARG,head_of_government,President,Javier Milei,Freedom Advances;Libertarian Party,2023-12-10
+ARG,head_of_state,President,Javier Milei,Freedom Advances;Libertarian Party,2023-12-10
+ARM,head_of_government,Prime Minister,Nikol Pashinyan,Civil Contract,2018-05-08
+ARM,head_of_state,President,Vahagn Khachatryan,nonpartisanism,2022-03-13
+ATG,head_of_government,Prime Minister,Gaston Browne,Antigua and Barbuda Labour Party,
+ATG,head_of_state,King,Charles III,,2022-09-08
+AUS,head_of_government,Prime Minister,Anthony Albanese,Australian Labor Party,2022-05-23
+AUS,head_of_state,King,Charles III,,2022-09-08
+AUT,head_of_government,Chancellor,Christian Stocker,Austrian People's Party,2025-03-03
+AUT,head_of_state,President,Alexander Van der Bellen,The Greens – The Green Alternative,2017-01-26
+AZE,head_of_government,Prime Minister,Ali Asadov,New Azerbaijan Party,2018-10-08
+AZE,head_of_state,President,Ilham Aliyev,New Azerbaijan Party,2003-10-31
+BDI,head_of_government,Prime Minister,Gervais Ndirakobuca,,2023-09-07
+BDI,head_of_state,President,Évariste Ndayishimiye,National Council for the Defense of Democracy–Forces for the Defense of Democracy,2020-06-18
+BEL,head_of_government,Prime Minister,Bart De Wever,New Flemish Alliance;People's Union,2025-02-03
+BEL,head_of_state,King,Philippe of Belgium,,2013-07-21
+BEN,head_of_government,President,Romuald Wadagni,independent politician,2026-05-24
+BEN,head_of_state,President,Romuald Wadagni,independent politician,2026-05-24
+BFA,head_of_government,Prime Minister,Apollinaire Joachim Kyélem de Tambèla,,2022-01-23
+BFA,head_of_state,President,Ibrahim Traoré,,2022-10-06
+BGD,head_of_government,Prime Minister,Tarique Rahman,Bangladesh Nationalist Party,2026-02-17
+BGR,head_of_government,Prime Minister,Rumen Radev,Bulgarian Socialist Party;Progressive Bulgaria,2026-05-08
+BGR,head_of_state,President,Iliana Iotova,Bulgarian Socialist Party,2026-01-23
+BHR,head_of_government,Prime Minister,"Salman bin Hamad, Crown Prince of Bahrain",,2020-11-11
+BHR,head_of_state,King,Hamad II of Bahrain,,1999-03-06
+BHS,head_of_government,Prime Minister,"Philip ""Brave"" Davis",Progressive Liberal Party,2021-09-17
+BHS,head_of_state,King,Charles III,,2022-09-08
+BIH,head_of_government,Chair of the Council of Ministers,Borjana Krišto,Croatian Democratic Union of Bosnia and Herzegovina,2022-12-28
+BIH,head_of_state,Member of the Presidency,Denis Bećirović,Social Democratic Party of Bosnia and Herzegovina,2022-11-16
+BIH,head_of_state,Member of the Presidency,Željka Cvijanović,Alliance of Independent Social Democrats,2022-11-16
+BIH,head_of_state,Member of the Presidency,Željko Komšić,Democratic Front;Social Democratic Party of Bosnia and Herzegovina,2022-11-16
+BLR,head_of_government,Prime Minister,Alexander Turchyn,independent politician,2025-03-10
+BLR,head_of_state,President,Alexander Lukashenka,independent politician,1994-07-20
+BLZ,head_of_government,Prime Minister,Johnny Briceño,People's United Party,2020-11-12
+BLZ,head_of_state,King,Charles III,,2022-09-08
+BOL,head_of_government,President,Rodrigo Paz,Christian Democratic Party,2025-11-08
+BOL,head_of_state,President,Rodrigo Paz,Christian Democratic Party,2025-11-08
+BRA,head_of_government,President,Luiz Inácio Lula da Silva,Workers' Party,2023-01-01
+BRA,head_of_state,President,Luiz Inácio Lula da Silva,Workers' Party,2023-01-01
+BRB,head_of_government,Prime Minister,Mia Mottley,Barbados Labour Party,2018-05-25
+BRB,head_of_state,President,Sandra Mason,independent politician,2021-11-30
+BRN,head_of_government,Sultan,Hassanal Bolkiah I of Brunei,,
+BRN,head_of_state,Sultan,Hassanal Bolkiah I of Brunei,,
+BTN,head_of_government,Prime Minister,Tshering Tobgay,People's Democratic Party,2024-01-28
+BTN,head_of_state,King,Jigme Khesar Namgyel Wangchuck,,2008-11-06
+BWA,head_of_state,President,Duma Boko,Botswana National Front;Umbrella for Democratic Change,2024-11-01
+CAF,head_of_government,Prime Minister,Félix Moloua,,2022-02-07
+CAF,head_of_state,President,Faustin-Archange Touadéra,United Hearts Movement,2016-03-30
+CAN,head_of_government,Prime Minister,Mark Carney,Liberal Party of Canada,2025-03-14
+CAN,head_of_state,King,Charles III,,2022-09-08
+CHE,head_of_government,Collective head of government,Swiss Federal Council,,
+CHE,head_of_state,Collective head of state,Swiss Federal Council,,
+CHL,head_of_government,President,José Antonio Kast,independent politician,2026-03-11
+CHL,head_of_state,President,José Antonio Kast,independent politician,2026-03-11
+CHN,head_of_government,Premier,Li Qiang,Chinese Communist Party,2023-03-11
+CHN,head_of_state,President,Xi Jinping,Chinese Communist Party,2013-03-14
+CIV,head_of_government,Prime Minister,Robert Beugré Mambé,,2023-10-16
+CIV,head_of_state,President,Alassane Ouattara,Democratic Party of Côte d'Ivoire – African Democratic Rally;Rally of the Republicans,2010-12-04
+CMR,head_of_government,Prime Minister,Joseph Ngute,Cameroon People's Democratic Movement,2019-01-04
+CMR,head_of_state,President,Paul Biya,Cameroon People's Democratic Movement,1982-11-06
+COD,head_of_government,Prime Minister,Ilunga Ilunkamba Sylvestre,People's Party for Reconstruction and Democracy,2019-09-07
+COD,head_of_state,President,Félix Tshisekedi,Union for Democracy and Social Progress,2019-01-24
+COG,head_of_government,Prime Minister,Anatole Collinet Makosso,Congolese Party of Labour,2021-05-12
+COG,head_of_state,President,Denis Sassou-Nguesso,Congolese Party of Labour,1997-10-25
+COL,head_of_government,President,Abelardo de la Espriella,independent politician,2026-08-07
+COL,head_of_state,President,Abelardo de la Espriella,independent politician,2026-08-07
+COM,head_of_government,President,Azali Assoumani,Convention for the Renewal of the Comoros,2016-05-26
+COM,head_of_state,President,Azali Assoumani,Convention for the Renewal of the Comoros,2016-01-01
+CPV,head_of_government,Prime Minister,Francisco Carvalho,African Party for the Independence of Cape Verde,2026-06-19
+CPV,head_of_state,President,José Maria Neves,African Party for the Independence of Cape Verde,2021-11-09
+CRI,head_of_government,President,Laura Fernández Delgado,Sovereign People's Party,2026-05-08
+CRI,head_of_state,President,Laura Fernández Delgado,Sovereign People's Party,2026-05-08
+CUB,head_of_government,Prime Minister,Manuel Marrero Cruz,Communist Party of Cuba,2019-12-21
+CUB,head_of_state,President,Miguel Díaz-Canel,Communist Party of Cuba,2018-04-19
+CYP,head_of_government,President,Nicos Christodoulides,,2023-02-28
+CYP,head_of_state,President,Nicos Christodoulides,,2023-02-28
+CZE,head_of_government,Prime Minister,Andrej Babiš,ANO 2011,2025-12-09
+CZE,head_of_state,President,Petr Pavel,independent politician,2023-03-09
+DEU,head_of_government,Chancellor,Friedrich Merz,Christian Democratic Union,2025-05-06
+DEU,head_of_state,President,Frank-Walter Steinmeier,Social Democratic Party of Germany,2017-03-19
+DJI,head_of_government,Prime Minister,Abdoulkader Kamil Mohamed,People's Rally for Progress,2013-04-01
+DJI,head_of_state,President,Ismail Omar Guelleh,People's Rally for Progress,1999-05-08
+DMA,head_of_government,Prime Minister,Roosevelt Skerrit,Dominica Labour Party,2004-01-08
+DMA,head_of_state,President,Sylvanie Burton,Dominica Labour Party,2023-10-02
+DNK,head_of_government,Prime Minister,Mette Frederiksen,Social Democrats,2019-06-27
+DNK,head_of_state,King,Frederik X of Denmark,,2024-01-14
+DOM,head_of_government,President,Luis Abinader,Modern Revolutionary Party,2020-08-16
+DOM,head_of_state,President,Luis Abinader,Modern Revolutionary Party,2020-08-16
+DZA,head_of_government,Prime Minister,Sifi Ghrieb,,2025-08-28
+DZA,head_of_state,President,Abdelmadjid Tebboune,National Liberation Front,2019-12-19
+ECU,head_of_government,President,Daniel Noboa,National Democratic Action,2023-11-23
+ECU,head_of_state,President,Daniel Noboa,National Democratic Action,2023-11-23
+EGY,head_of_government,Prime Minister,Mostafa Madbouly,independent politician,2018-06-14
+EGY,head_of_state,President,Abdel Fattah el-Sisi,independent politician,2014-06-08
+ERI,head_of_government,President,Isaias Afwerki,People's Front for Democracy and Justice,1993-01-01
+ERI,head_of_state,President,Isaias Afwerki,People's Front for Democracy and Justice,1993-01-01
+ESP,head_of_government,Prime Minister,Pedro Sánchez,Spanish Socialist Workers' Party,2018-06-02
+ESP,head_of_state,King,Felipe VI of Spain,,2014-06-19
+EST,head_of_government,Prime Minister,Kristen Michal,Estonian Reform Party,2024-07-23
+EST,head_of_state,President,Ülle Madise,independent politician,2026-10-12
+ETH,head_of_government,Prime Minister,Abiy Ahmed,Prosperity Party,2018-04-01
+ETH,head_of_state,President,Taye Atske Selassie,independent politician,2024-10-07
+FIN,head_of_government,Prime Minister,Petteri Orpo,National Coalition Party,2023-06-20
+FIN,head_of_state,President,Alexander Stubb,National Coalition Party,2024-03-01
+FJI,head_of_government,Prime Minister,Sitiveni Rabuka,People's Alliance;Soqosoqo ni Vakavulewa ni Taukei,2022-12-24
+FJI,head_of_state,President,Wiliame Katonivere,People's Alliance,2021-11-12
+FRA,head_of_government,Prime Minister,Sébastien Lecornu,Renaissance,2025-09-09
+FRA,head_of_state,President,Emmanuel Macron,Renaissance,2017-05-14
+FSM,head_of_government,President,Wesley Simina,,2023-01-01
+FSM,head_of_state,President,Wesley Simina,,2023-01-01
+GAB,head_of_government,Prime Minister,Raymond Ndong Sima,,2023-09-07
+GAB,head_of_state,President,Brice Clotaire Oligui Nguema,Democratic Union of Builders,2023-08-30
+GBR,head_of_government,Prime Minister,Andy Burnham,Co-operative Party;Labour Party,2026-07-20
+GBR,head_of_state,King,Charles III,,2022-09-08
+GEO,head_of_government,Prime Minister,Irakli Kobakhidze,Georgian Dream,2024-02-08
+GEO,head_of_state,President,Mikheil Kavelashvili,People's Power,2024-12-29
+GHA,head_of_government,President,John Mahama,National Democratic Congress,2025-01-07
+GHA,head_of_state,President,John Mahama,National Democratic Congress,2025-01-07
+GIN,head_of_government,Prime Minister,Bah Oury,Union des démocrates pour la renaissance de la Guinée,2024-02-27
+GIN,head_of_state,President,Mamadi Doumbouya,independent politician,2021-10-01
+GMB,head_of_government,President,Adama Barrow,National People's Party,2017-01-21
+GMB,head_of_state,President,Adama Barrow,National People's Party,2017-01-21
+GNB,head_of_government,Prime Minister,Rui Duarte de Barros,,2023-12-21
+GNQ,head_of_government,Prime Minister,Manuel Osa Nsue Nsua,,2024-08-17
+GNQ,head_of_state,President,Teodoro Obiang,Democratic Party of Equatorial Guinea;United National Workers' Party,1979-08-03
+GRC,head_of_government,Prime Minister,Kyriakos Mitsotakis,New Democracy,2019-06-08
+GRC,head_of_state,President,Konstantinos Tasoulas,New Democracy,2025-03-13
+GRD,head_of_government,Prime Minister,Dickon Mitchell,National Democratic Congress,2022-01-01
+GRD,head_of_state,King,Charles III,,2022-09-08
+GTM,head_of_government,President,Bernardo Arévalo de León,Semilla Movement,2024-01-15
+GTM,head_of_state,President,Bernardo Arévalo de León,Semilla Movement,2024-01-15
+GUY,head_of_government,Prime Minister,Hugo Chávez,People's Progressive Party,2020-08-02
+GUY,head_of_state,President,Irfaan Ali,People's Progressive Party,2020-08-02
+HND,head_of_government,President,Nasry Asfura,National Party of Honduras,2026-01-27
+HND,head_of_state,President,Nasry Asfura,National Party of Honduras,2026-01-27
+HRV,head_of_government,Prime Minister,Andrej Plenković,Croatian Democratic Union,2016-10-19
+HRV,head_of_state,President,Zoran Milanović,Social Democratic Party of Croatia,2020-02-19
+HTI,head_of_government,Prime Minister,Alix Didier Fils-Aimé,,2024-11-11
+HTI,head_of_state,President,Transitional Presidential Council,,2024-04-25
+HUN,head_of_government,Prime Minister,Péter Magyar,Respect and Freedom Party,2026-05-09
+HUN,head_of_state,President,András Baka,Hungarian Democratic Forum,2026-08-19
+IDN,head_of_government,President,Prabowo Subianto,Great Indonesia Movement Party,
+IDN,head_of_state,President,Prabowo Subianto,Great Indonesia Movement Party,2024-10-20
+IND,head_of_government,Prime Minister,Narendra Modi,Bharatiya Janata Party,2014-05-26
+IND,head_of_state,President,Droupadi Murmu,Bharatiya Janata Party,2022-07-25
+IRL,head_of_government,Taoiseach,Micheál Martin,Fianna Fáil,2025-01-23
+IRL,head_of_state,President,Catherine Connolly,independent politician,2025-11-11
+IRN,head_of_government,President,Masoud Pezeshkian,independent politician,2024-07-28
+IRN,head_of_state,Supreme Leader,Mojtaba Khamenei,independent politician,2026-03-08
+IRQ,head_of_government,Prime Minister,Muhammad Shia' al-Sudani,Islamic Dawa Party,2022-10-27
+IRQ,head_of_state,President,Nizar Amidi,Patriotic Union of Kurdistan,2022-10-17
+ISL,head_of_government,Prime Minister,Kristrún Mjöll Frostadóttir,Social Democratic Alliance,2024-12-21
+ISL,head_of_state,President,Halla Tómasdóttir,independent politician,2024-08-01
+ISR,head_of_government,Prime Minister,Gadi Eisenkot,Yashar,2026-12-10
+ISR,head_of_state,President,Isaac Herzog,Israeli Labor Party,2021-07-07
+ITA,head_of_government,Prime Minister,Giorgia Meloni,Brothers of Italy,2022-10-22
+ITA,head_of_state,President,Sergio Mattarella,independent politician,2015-02-03
+JAM,head_of_government,Prime Minister,Andrew Holness,Jamaica Labour Party,
+JAM,head_of_state,King,Charles III,,2022-09-08
+JOR,head_of_government,Prime Minister,Jafar Hassan,independent politician,2024-09-15
+JOR,head_of_state,King,Abdullah II of Jordan,,
+JPN,head_of_government,Prime Minister,Sanae Takaichi,Liberal Democratic Party,2025-10-21
+JPN,head_of_state,Emperor,Naruhito,,2019-05-01
+KAZ,head_of_government,Prime Minister,Olzhas Bektenov,Amanat,2024-02-06
+KAZ,head_of_state,President,Kassym-Jomart Tokayev,Amanat;Nur Otan,2019-03-20
+KEN,head_of_government,President,William Ruto,United Democratic Alliance,2022-09-13
+KEN,head_of_state,President,William Ruto,United Democratic Alliance,2022-09-13
+KGZ,head_of_government,Prime Minister,Adylbek Kasymaliev,,2024-12-16
+KGZ,head_of_state,President,Sadyr Japarov,Mekenchil,2021-01-28
+KHM,head_of_government,Prime Minister,Hun Manet,Cambodian People's Party,
+KHM,head_of_state,King,Norodom Sihamoni,,2004-10-14
+KIR,head_of_government,President,Taneti Maamau,Tobwaan Kiribati Party,2016-03-11
+KIR,head_of_state,President,Taneti Maamau,Tobwaan Kiribati Party,2016-03-11
+KNA,head_of_government,Prime Minister,Terrance Drew,Saint Kitts and Nevis Labour Party,2022-01-01
+KNA,head_of_state,King,Charles III,,2022-09-08
+KOR,head_of_government,Prime Minister,Han Seong-sook,independent politician,2026-07-01
+KOR,head_of_state,President,Lee Jae Myung,Democratic Party of Korea,2025-06-04
+KWT,head_of_government,Prime Minister,Sabah Al-Khalid Al-Sabah,independent politician,
+KWT,head_of_state,Emir,Mishal Al-Ahmad Al-Jaber Al-Sabah,,2023-12-16
+LAO,head_of_government,Prime Minister,Sonexay Siphandone,Lao People's Revolutionary Party,2022-12-30
+LAO,head_of_state,President,Thongloun Sisoulith,Lao People's Revolutionary Party,
+LBN,head_of_government,Prime Minister,Nawaf Salam,independent politician,2025-02-08
+LBN,head_of_state,President,Joseph Aoun,independent politician,2025-01-09
+LBR,head_of_government,President,Joseph Boakai,Unity Party,2024-01-01
+LBR,head_of_state,President,Joseph Boakai,Unity Party,2024-01-01
+LBY,head_of_government,Prime Minister,Abd al-Hamid Al-Dabiba,independent politician,2021-02-05
+LBY,head_of_state,Chairman of the Presidential Council,Mohamed al-Menfi,independent politician,2021-03-15
+LCA,head_of_government,Prime Minister,Philip J. Pierre,Saint Lucia Labour Party,2021-07-28
+LCA,head_of_state,King,Charles III,,2022-09-08
+LIE,head_of_government,Prime Minister,Brigitte Haas,Fatherland Union,2025-04-10
+LIE,head_of_state,Prince,"Hans-Adam II, Prince of Liechtenstein",,1989-11-13
+LKA,head_of_government,Prime Minister,Harini Amarasuriya,National People's Power,2024-09-24
+LKA,head_of_state,President,Anura Kurankan Dissanayake,Janatha Vimukthi Peramuna;National People's Power,2024-09-23
+LSO,head_of_government,Prime Minister,Sam Matekane,Revolution for Prosperity,2022-10-28
+LSO,head_of_state,King,Letsie III of Lesotho,,1996-02-07
+LTU,head_of_government,Prime Minister,Mindaugas Sinkevičius,Social Democratic Party of Lithuania,2026-07-14
+LTU,head_of_state,President,Gitanas Nausėda,independent politician,2019-07-12
+LUX,head_of_government,Prime Minister,Luc Frieden,Christian Social People's Party,2023-11-17
+LUX,head_of_state,Grand Duke,"Guillaume V, Grand Duke of Luxembourg",,2025-10-03
+LVA,head_of_government,Prime Minister,Andris Kulbergs,United List;independent politician,2026-05-28
+LVA,head_of_state,President,Edgars Rinkēvičs,,2023-07-08
+MAR,head_of_government,Prime Minister,Fatima Ezzahra El Mansouri,Authenticity and Modernity Party,2026-09-29
+MAR,head_of_state,King,Mohammed VI of Morocco,,1999-07-23
+MCO,head_of_government,Minister of State,Christophe Mirmand,,2025-07-21
+MCO,head_of_state,Prince,"Albert II, Prince of Monaco",,2005-04-06
+MDA,head_of_government,Prime Minister,Vasile Tofan,,2026-07-22
+MDA,head_of_state,President,Maia Sandu,Liberal Democratic Party of Moldova,2020-12-24
+MDG,head_of_government,Prime Minister,Mamitiana Rajaonarison,,2026-03-15
+MDG,head_of_state,President,Michael Randrianirina,,2025-10-14
+MDV,head_of_government,President,Mohamed Muizzu,People's National Congress,2023-11-17
+MDV,head_of_state,President,Mohamed Muizzu,People's National Congress,2023-11-17
+MEX,head_of_government,President,Claudia Sheinbaum,Morena,2024-09-30
+MEX,head_of_state,President,Claudia Sheinbaum,Morena,2024-10-01
+MHL,head_of_government,President,Hilda Heine,independent politician,2024-01-03
+MHL,head_of_state,President,Hilda Heine,independent politician,2024-01-03
+MKD,head_of_government,Prime Minister,Hristijan Mickoski,Internal Macedonian Revolutionary Organization – Democratic Party for Macedonian National Unity,2024-06-23
+MKD,head_of_state,President,Gordana Siljanovska-Davkova,Internal Macedonian Revolutionary Organization – Democratic Party for Macedonian National Unity,2024-05-12
+MLI,head_of_government,Prime Minister,Abdoulaye Maïga,,2022-08-21
+MLI,head_of_state,President,Assimi Goïta,,2021-05-24
+MLT,head_of_government,Prime Minister,Robert Abela,Labour Party,2020-01-01
+MLT,head_of_state,President,Myriam Spiteri Debono,Labour Party,2024-04-04
+MMR,head_of_government,President,Min Aung Hlaing,Union Solidarity and Development Party,
+MMR,head_of_state,President,Min Aung Hlaing,Union Solidarity and Development Party,
+MNE,head_of_government,Prime Minister,Milojko Spajić,Europe Now,2023-10-31
+MNE,head_of_state,President,Jakov Milatović,,2023-05-20
+MNG,head_of_government,Prime Minister,Uchral Nyam-Osor,,2026-03-30
+MNG,head_of_state,President,Khurelsukh Ukhnaa,Mongolian People's Party,2021-06-25
+MOZ,head_of_government,Prime Minister,Maria Benvinda Levy,,2025-01-15
+MOZ,head_of_state,President,Daniel Chapo,FRELIMO,2025-01-15
+MRT,head_of_government,Prime Minister,Moctar Ould Djay,Equity Party,2024-08-02
+MRT,head_of_state,President,Mohamed Ould Ghazouani,Equity Party;Union for the Republic,2019-08-01
+MUS,head_of_government,Prime Minister,Pravind Jugnauth,Militant Socialist Movement,2017-01-23
+MUS,head_of_state,President,Dharam Gokhool,Labour Party,2024-12-06
+MWI,head_of_government,President,Peter Mutharika,Democratic Progressive Party,
+MWI,head_of_state,President,Peter Mutharika,Democratic Progressive Party,
+MYS,head_of_government,Prime Minister,Anwar Ibrahim,People's Justice Party,2022-11-24
+MYS,head_of_state,King (Yang di-Pertuan Agong),Ibrahim Iskandar of Johor,,2024-01-31
+NAM,head_of_government,Prime Minister,Elijah Ngurare,SWAPO Party,2025-03-21
+NAM,head_of_state,President,Netumbo Nandi-Ndaitwah,SWAPO Party,2025-03-21
+NER,head_of_government,Prime Minister,Ali Lamine Zeine,National Movement for the Development of Society,2023-08-08
+NER,head_of_state,President,Abdourahamane Tiani,independent politician,2023-07-28
+NGA,head_of_government,President,Bola Tinubu,Action Congress of Nigeria;All Progressives Congress,2023-05-29
+NGA,head_of_state,President,Bola Tinubu,Action Congress of Nigeria;All Progressives Congress,2023-05-29
+NIC,head_of_government,Co-President,Daniel Ortega,Sandinista National Liberation Front,2007-01-10
+NIC,head_of_state,Co-President,Daniel Ortega,Sandinista National Liberation Front,2007-01-10
+NLD,head_of_government,Prime Minister,Rob Jetten,Democrats 66,2026-02-23
+NLD,head_of_state,King,William Alexander of the Netherlands,,2013-04-30
+NOR,head_of_government,Prime Minister,Jonas Gahr Støre,Norwegian Labour Party,2021-10-14
+NOR,head_of_state,King,Haakon VIII of Norway,,2026-08-28
+NPL,head_of_government,Prime Minister,Pushpa Kamal Dahal,Communist Party of Nepal (Maoist Centre),2022-12-26
+NPL,head_of_state,President,Ram Chandra Poudel,Nepali Congress;independent politician,2023-01-01
+NRU,head_of_government,President,David Adeang,Nauru First,2023-10-30
+NRU,head_of_state,President,David Adeang,Nauru First,2023-09-30
+NZL,head_of_government,Prime Minister,Christopher Luxon,New Zealand National Party,2023-11-27
+NZL,head_of_state,King,Charles III,,2022-09-08
+OMN,head_of_government,Sultan,Haitham bin Tarik Al Said,,2020-01-11
+OMN,head_of_state,Sultan,Haitham bin Tarik Al Said,,2020-01-11
+PAK,head_of_government,Prime Minister,Shehbaz Sharif,Pakistan Muslim League (N),2022-04-11
+PAK,head_of_state,President,Asif Ali Zardari,Pakistan Peoples Party,2024-01-01
+PAN,head_of_government,President,José Raúl Mulino,Realizing Goals,2024-07-01
+PAN,head_of_state,President,José Raúl Mulino,Realizing Goals,2024-07-01
+PER,head_of_state,President,Keiko Fujimori,People's Force,2026-07-28
+PHL,head_of_government,President,Bongbong Marcos,Partido Federal ng Pilipinas,2022-06-30
+PHL,head_of_state,President,Bongbong Marcos,Partido Federal ng Pilipinas,2022-06-30
+PLW,head_of_government,President,Surangel Whipps Jr.,independent politician,2021-01-21
+PLW,head_of_state,President,Surangel Whipps Jr.,independent politician,2021-01-21
+PNG,head_of_government,Prime Minister,James Marape,Pangu Party,2019-05-30
+PNG,head_of_state,King,Charles III,,2022-09-08
+POL,head_of_government,Prime Minister,Donald Tusk,Civic Coalition;European People's Party,2023-12-13
+POL,head_of_state,President,Karol Nawrocki,independent politician,2025-08-06
+PRK,head_of_government,Premier,Pak Thae-song,Workers’ Party of Korea,2024-12-01
+PRK,head_of_state,Supreme Leader,Kim Jong-un,Workers’ Party of Korea,2011-12-30
+PRT,head_of_government,Prime Minister,Luís Montenegro,Social Democratic Party,2024-04-02
+PRT,head_of_state,President,António José Seguro,Socialist Party,2026-03-09
+PRY,head_of_government,President,Pedro Alliana,Colorado Party,2026-11-07
+PRY,head_of_state,President,Pedro Alliana,Colorado Party,2026-11-07
+PSE,head_of_government,Prime Minister,Mohammad Mustafa,independent politician,
+PSE,head_of_state,President,Mahmoud Abbas,Fatah,2005-01-15
+QAT,head_of_government,Prime Minister,Mohammed bin Abdulrahman Al Thani,independent politician,2023-01-01
+QAT,head_of_state,Emir,Tamim bin Hamad Al Thani,,2013-06-25
+ROU,head_of_government,Prime Minister,Luca Niculescu,independent politician,2026-10-20
+ROU,head_of_state,President,Nicușor Dan,independent politician,2025-05-26
+RUS,head_of_government,Prime Minister,Mikhail Mishustin,,2020-01-16
+RUS,head_of_state,President,Vladimir Putin,,2012-05-07
+RWA,head_of_government,Prime Minister,Justin Nsengiyumva,,2025-07-25
+RWA,head_of_state,President,Paul Kagame,Rwandan Patriotic Front,2000-03-24
+SAU,head_of_government,Prime Minister,Mohammed bin Salman,,2022-09-27
+SAU,head_of_state,King,Salman bin Abdulaziz Al Saud,,2015-01-23
+SDN,head_of_government,Prime Minister,Abdalla Hamdok,,2019-08-21
+SDN,head_of_state,Chairman of the Transitional Sovereignty Council,Abdel Fattah al-Burhan,,2019-04-12
+SEN,head_of_government,President,Bassirou Diomaye Faye,"African Patriots of Senegal for Work, Ethics and Fraternity",2024-04-02
+SEN,head_of_state,President,Bassirou Diomaye Faye,"African Patriots of Senegal for Work, Ethics and Fraternity",2024-04-02
+SGP,head_of_government,Prime Minister,Lawrence Wong,People's Action Party,2024-05-15
+SGP,head_of_state,President,Tharman Shanmugaratnam,People's Action Party,2023-09-14
+SLB,head_of_government,Prime Minister,Jeremiah Manele,,2024-05-02
+SLB,head_of_state,King,Charles III,,2022-09-08
+SLE,head_of_government,Chief Minister,David Sengeh,,2023-01-01
+SLE,head_of_state,President,Julius Maada Bio,Sierra Leone People's Party,2018-04-04
+SLV,head_of_government,President,Nayib Bukele,Nuevas Ideas,2019-06-01
+SLV,head_of_state,President,Nayib Bukele,Nuevas Ideas,2019-06-01
+SMR,head_of_state,Captain Regent,Denise Bronzetti,Party of Socialists and Democrats,2025-04-01
+SMR,head_of_state,Captain Regent,Italo Righi,Sammarinese Christian Democratic Party,2025-04-01
+SOM,head_of_government,Prime Minister,Hamza Abdi Barre,Union for Peace and Development Party,2022-06-25
+SOM,head_of_state,President,Hassan Sheikh Mohamud,Union for Peace and Development Party,2022-05-15
+SRB,head_of_government,Prime Minister,Đuro Macut,independent politician,2025-04-16
+SRB,head_of_state,President,Aleksandar Čupić,Students' List,2026-11-19
+SSD,head_of_government,President,Salva Kiir Mayardit,Sudan People's Liberation Movement,
+SSD,head_of_state,President,Salva Kiir Mayardit,Sudan People's Liberation Movement,2011-07-09
+STP,head_of_government,Prime Minister,Américo Ramos,,2025-01-12
+STP,head_of_state,President,Carlos Vila Nova,Independent Democratic Action,2021-10-02
+SUR,head_of_government,President,Jennifer Geerlings-Simons,National Democratic Party,2025-07-16
+SUR,head_of_state,President,Jennifer Geerlings-Simons,National Democratic Party,2025-07-16
+SVK,head_of_government,Prime Minister,Robert Fico,Direction – Social Democracy,2023-10-25
+SVK,head_of_state,President,Peter Pellegrini,Voice – Social Democracy,2024-06-15
+SVN,head_of_government,Prime Minister,Janez Janša,Slovenian Democratic Party,2026-06-04
+SVN,head_of_state,President,Nataša Pirc Musar,independent politician,2022-12-22
+SWE,head_of_government,Prime Minister,Ulf Kristersson,Moderate Party,2022-10-18
+SWE,head_of_state,King,Carl XVI Gustaf of Sweden,,1973-09-15
+SWZ,head_of_government,Prime Minister,Edeupa Yerimin,independent politician,2023-11-04
+SWZ,head_of_state,King,Mswati III,,1986-04-25
+SYC,head_of_government,President,Patrick Herminie,United Seychelles Party,2025-10-26
+SYC,head_of_state,President,Patrick Herminie,United Seychelles Party,2025-10-26
+SYR,head_of_state,President,Ahmed al-Sharaa,,2025-01-29
+TCD,head_of_state,President,Mahamat Déby,Patriotic Salvation Movement;independent politician,
+TGO,head_of_government,President of the Council of Ministers,Faure Essozimna Gnassingbé,Rally of the Togolese People;Union for the Republic,2025-05-03
+TGO,head_of_state,President,Jean-Lucien Savi de Tové,Patriotic Pan-African Convergence,2025-05-03
+THA,head_of_government,Prime Minister,Paetongtarn Shinawatra,Pheu Thai Party,2024-08-16
+THA,head_of_state,King,Rama X of Thailand,,2016-10-13
+TJK,head_of_government,Prime Minister,Kokhir Rasulzoda,People's Democratic Party of Tajikistan,2013-11-23
+TJK,head_of_state,President,Emomali Rahmon,People's Democratic Party of Tajikistan,
+TKM,head_of_government,President,Serdar Berdimuhamedow,Democratic Party of Turkmenistan,2022-03-19
+TKM,head_of_state,President,Serdar Berdimuhamedow,Democratic Party of Turkmenistan,2022-03-19
+TLS,head_of_government,Prime Minister,Xanana Gusmão,National Congress for Timorese Reconstruction;Revolutionary Front for an Independent East Timor,2023-01-01
+TLS,head_of_state,President,José Ramos-Horta,Revolutionary Front for an Independent East Timor,2022-05-20
+TON,head_of_government,Prime Minister,"Fatafehi Fakafānua, 8th Lord Fakafānua",independent politician,2025-12-18
+TON,head_of_state,King,Tupou VI of Tonga,,2012-03-18
+TTO,head_of_government,Prime Minister,Kamla Persad-Bissessar,United National Congress,2025-05-01
+TTO,head_of_state,President,Christine Kangaloo,People's National Movement,2023-03-20
+TUN,head_of_government,Prime Minister,Sarra Zaafrani,independent politician,2025-03-21
+TUN,head_of_state,President,Kais Saied,,2019-10-23
+TUR,head_of_government,President,Recep Tayyip Erdoğan,Justice and Development Party,2018-06-24
+TUR,head_of_state,President,Recep Tayyip Erdoğan,Justice and Development Party,2014-08-28
+TUV,head_of_government,Prime Minister,Ben Do,independent politician,2024-02-26
+TUV,head_of_state,King,Charles III,,2022-09-08
+TWN,head_of_government,Premier,Cho Jung-tai,Democratic Progressive Party,2024-05-20
+TWN,head_of_state,President,Lai Ching-te,Democratic Progressive Party,2024-05-20
+TZA,head_of_government,President,Samia Suluhu Hassan,Party of the Revolution,
+TZA,head_of_state,President,Samia Suluhu Hassan,Party of the Revolution,2021-03-19
+UGA,head_of_government,Prime Minister,Nabbanja Robinah,National Resistance Movement,2021-06-01
+UGA,head_of_state,President,Yoweri Museveni,National Resistance Movement,1986-01-29
+UKR,head_of_government,Prime Minister,Serhii Koretskyi,,2026-07-16
+UKR,head_of_state,President,Volodymyr Zelenskyy,Servant of the People;independent politician,2019-05-20
+URY,head_of_government,President,Yamandú Orsi,Broad Front;Movement of Popular Participation,2025-03-01
+URY,head_of_state,President,Yamandú Orsi,Broad Front;Movement of Popular Participation,2025-03-01
+USA,head_of_government,President,Donald Trump,Republican Party,2025-01-20
+USA,head_of_state,President,Donald Trump,Republican Party,2025-01-20
+UZB,head_of_government,Prime Minister,Abdulla Aripov,,2016-12-14
+UZB,head_of_state,President,Shavkat Mirziyoyev,New Uzbekistan Party;Self-Sacrifice National Democratic Party,2016-09-08
+VAT,head_of_government,President of the Governorate,Raffaella Petrini,,2025-03-01
+VAT,head_of_state,Pope,Leo XIV,,2025-05-08
+VCT,head_of_government,Prime Minister,Godwin Friday,New Democratic Party,
+VCT,head_of_state,King,Charles III,,2022-09-08
+VEN,head_of_state,President,Delcy Rodriguez,United Socialist Party of Venezuela,2026-01-03
+VNM,head_of_government,Prime Minister,Phạm Minh Chính,Communist Party of Vietnam,2021-04-05
+VNM,head_of_state,President,Tô Lâm,Communist Party of Vietnam,2024-05-22
+VUT,head_of_government,Prime Minister,Bob Loughman,Vanua'aku Pati,2020-04-20
+VUT,head_of_state,President,Nikenike Vurobaravu,Vanua'aku Pati,2022-07-23
+WSM,head_of_government,Prime Minister,Fiamē Naomi Mataʻafa,Faʻatuatua i le Atua Samoa ua Tasi;Samoa Uniting Party,2021-05-24
+WSM,head_of_state,O le Ao o le Malo,Va'aletoa Sualauvi II,independent politician,2017-07-21
+XKX,head_of_government,Prime Minister,Albin Kurti,Vetëvendosje!,2021-03-22
+XKX,head_of_state,President,Justina Shiroka Pula,independent politician,2026-10-07
+YEM,head_of_government,Prime Minister,Salem Saleh bin Braik,,2025-05-03
+YEM,head_of_state,President,Rashad al-Alimi,General People's Congress,2022-04-07
+ZAF,head_of_government,President,Cyril Ramaphosa,African National Congress,2018-02-15
+ZAF,head_of_state,President,Cyril Ramaphosa,African National Congress,2018-02-15
+ZMB,head_of_state,President,Hakainde Hichilema,United Party for National Development,2021-08-24
+ZWE,head_of_government,President,Emmerson Mnangagwa,Zimbabwe African National Union – Patriotic Front,2017-11-24
+ZWE,head_of_state,President,Emmerson Mnangagwa,Zimbabwe African National Union – Patriotic Front,2017-11-24

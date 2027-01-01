@@ -1,0 +1,15 @@
+code,topic,name,unit,source,source_code,source_updated_on,source_url
+population,demography,Population,people,World Bank - World Development Indicators,SP.POP.TOTL,2026-12-16,https://data.worldbank.org/indicator/SP.POP.TOTL
+population_growth,demography,Population growth,% per year,World Bank - World Development Indicators,SP.POP.GROW,2026-12-16,https://data.worldbank.org/indicator/SP.POP.GROW
+life_expectancy,demography,Life expectancy at birth,years,World Bank - World Development Indicators,SP.DYN.LE00.IN,2026-12-16,https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+fertility_rate,demography,Fertility rate,births per woman,World Bank - World Development Indicators,SP.DYN.TFRT.IN,2026-12-16,https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+population_65_plus,demography,Population aged 65 and over,% of population,World Bank - World Development Indicators,SP.POP.65UP.TO.ZS,2026-12-16,https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+death_rate,demography,Death rate,"deaths per 1,000 people",World Bank - World Development Indicators,SP.DYN.CDRT.IN,2026-12-16,https://data.worldbank.org/indicator/SP.DYN.CDRT.IN
+urban_population,geography,Urban population,% of population,World Bank - World Development Indicators,SP.URB.TOTL.IN.ZS,2026-12-16,https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+population_density,geography,Population density,people per km²,World Bank - World Development Indicators,EN.POP.DNST,2026-12-16,https://data.worldbank.org/indicator/EN.POP.DNST
+forest_area,geography,Forest area,% of land area,World Bank - World Development Indicators,AG.LND.FRST.ZS,2026-12-16,https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+gdp,economy,GDP,current US$,World Bank - World Development Indicators,NY.GDP.MKTP.CD,2026-12-16,https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
+gdp_per_capita,economy,GDP per capita,current US$,World Bank - World Development Indicators,NY.GDP.PCAP.CD,2026-12-16,https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+gdp_growth,economy,GDP growth,% per year,World Bank - World Development Indicators,NY.GDP.MKTP.KD.ZG,2026-12-16,https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
+inflation,economy,Inflation,% per year,World Bank - World Development Indicators,FP.CPI.TOTL.ZG,2026-12-16,https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG
+unemployment,economy,Unemployment,% of labor force,World Bank - World Development Indicators,SL.UEM.TOTL.ZS,2026-12-16,https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS
