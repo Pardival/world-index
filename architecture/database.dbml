@@ -1,0 +1,58 @@
+Table countries {
+  iso3 varchar [primary key]
+  iso2 varchar 
+  name_en varchar [not null]
+  capital varchar
+  region varchar
+  subregion varchar
+  area_km2 numeric
+  latitude numeric
+  longitude numeric
+  landlocked bool
+  un_member bool
+  currencies varchar
+  languages varchar
+  borders varchar
+  flag_emoji varchar
+}
+
+Table indicator_values {
+ id bigint [pk, increment]
+ country_iso3 varchar [ref: > countries.iso3, not null]
+ indicator_code varchar [ref: > indicators.code, not null]
+ year int [not null]
+ value numeric [not null]
+
+ indexes {
+  (country_iso3, indicator_code, year) [unique]
+ }
+}
+
+Table indicators {
+ code varchar [primary key]
+ topic varchar [not null]
+ name_en varchar [not null] 
+ unit varchar [not null]
+ source varchar
+ source_code varchar
+ source_updated_on date
+ source_url varchar
+}
+
+Table leaders {
+  id bigint [pk, increment]
+  country_iso3 varchar [ref: > countries.iso3, not null]
+  role varchar [not null]
+  title varchar [not null]
+  name_en varchar [not null]
+  party varchar
+  start_date date
+}
+
+Table stories {
+  id bigint [pk, increment]
+  country_iso3 varchar [ref: > countries.iso3, not null, unique]
+  summary text [not null]
+  source_url varchar [not null]
+}
+

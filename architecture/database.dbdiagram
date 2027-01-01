@@ -1,0 +1,110 @@
+{
+  "version": "4.0.0",
+  "darkMode": true,
+  "gridEnabling": true,
+  "currentViewName": null,
+  "defaultView": {
+    "detailLevel": "All",
+    "relationshipMode": "All",
+    "tablePositions": [
+      {
+        "name": "countries",
+        "schemaName": "public",
+        "x": 16,
+        "y": 16
+      },
+      {
+        "name": "indicators",
+        "schemaName": "public",
+        "x": 16,
+        "y": 568
+      },
+      {
+        "name": "leaders",
+        "schemaName": "public",
+        "x": 496,
+        "y": 16
+      },
+      {
+        "name": "stories",
+        "schemaName": "public",
+        "x": 496,
+        "y": 312
+      },
+      {
+        "name": "indicator_values",
+        "schemaName": "public",
+        "x": 496,
+        "y": 520
+      }
+    ],
+    "tableGroupCollapseStates": [],
+    "stickyNoteLayouts": [],
+    "referencePaths": [
+      {
+        "firstFieldNames": [
+          "iso3"
+        ],
+        "firstTableName": "countries",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "country_iso3"
+        ],
+        "secondTableName": "leaders",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "iso3"
+        ],
+        "firstTableName": "countries",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "country_iso3"
+        ],
+        "secondTableName": "stories",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "iso3"
+        ],
+        "firstTableName": "countries",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "country_iso3"
+        ],
+        "secondTableName": "indicator_values",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "code"
+        ],
+        "firstTableName": "indicators",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "indicator_code"
+        ],
+        "secondTableName": "indicator_values",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      }
+    ],
+    "elementPositions": [],
+    "groupCollapseStates": [],
+    "linkPaths": []
+  },
+  "views": {}
+}
